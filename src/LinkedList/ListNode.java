@@ -1,10 +1,12 @@
 package LinkedList;
 
 public class ListNode {
-    int value ;
+    int val ;
     ListNode next ;
-    ListNode(int value){
-        this.value = value ;
+    ListNode prev ;
+    ListNode(int val){
+        this.val = val ;
         next = null ;
+        prev = null ;
     }
 }
