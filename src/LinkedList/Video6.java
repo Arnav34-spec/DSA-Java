@@ -1,7 +1,7 @@
 package LinkedList;
 //   Odd Even Linked List
 public class Video6 {
-    public ListNode oddEvenList(ListNode head){
+    public ListNode oddEvenList(ListNode head){ // TC - > O(N), SC -> O(1)
         if (head == null || head.next == null) return head ;
         ListNode odd = head ;
         ListNode even = head.next ;
